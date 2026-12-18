@@ -67,3 +67,9 @@ input {
     background-color: goldenrod;
     font-weight: 700;
 }
+ligne10, .ligne11, .ligne12, .ligne13, .ligne14 {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 8px;
+}
