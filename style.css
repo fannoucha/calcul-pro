@@ -1,0 +1,69 @@
+body {
+    background-color: black;
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 16px;
+    font-family: -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+.ecran {
+    background-color: #1c1c1c;   /* seule vraie correction : fond sombre au lieu de blanc */
+    border-radius: 18px;
+    padding: 12px 16px;
+    margin-bottom: 12px;
+}
+#expression {
+    color: #888;
+    font-size: 1.2rem;
+    text-align: left;
+    min-height: 1.5rem;
+}
+.ligne1, .ligne2, .ligne3, .ligne4, .ligne5 {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+button {
+    flex: 1;
+    height: 60px;
+    border-radius: 18px;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+button:active {
+    opacity: 0.7;
+}
+input {
+    border-radius: 18px;
+    width: 100%;
+    height: 80px;
+    box-sizing: border-box;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    text-align: right;
+    font-size: 3rem;
+    font-weight: 300;
+}
+.chiffre {
+    color: white;
+    background-color: blue;
+    font-weight: 700;
+}
+.sign {
+    color: white;
+    background-color: red;
+    font-weight: 700;
+}
+.egal {
+    color: white;
+    background-color: green;
+    font-weight: 700;
+}
+.reset, .signs, .percent {
+    color: white;
+    background-color: goldenrod;
+    font-weight: 700;
+}
